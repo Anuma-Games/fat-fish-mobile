@@ -25,7 +25,7 @@ dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: ^6.0.0
-  bloc_test: ^10.0.0
+  bloc_test: ^10.0.1
   mocktail: ^1.0.5
   drift_dev: ^2.35.3
   build_runner: ^2.16.1
